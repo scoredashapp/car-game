@@ -1,0 +1,86 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hemnity-dev",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "HM_DEV_ROOT=/Users/gulashankumarsony/Desktop/ai codes/Hemnity_EDU",
+        "php",
+        "-S",
+        "localhost:8091",
+        "-t",
+        "/Users/gulashankumarsony/Desktop/ai codes/Hemnity_EDU",
+        "/Users/gulashankumarsony/Desktop/ai codes/Hemnity_EDU/tools/dev-router.php"
+      ],
+      "port": 8091
+    },
+    {
+      "name": "gods-eye-view",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "cd \"/Users/gulashankumarsony/Desktop/ai codes/gods-eye-view\" && export PATH=\"$HOME/.local/node-v24.22.3-darwin-arm64/bin:$PATH\" && npm run dev"
+      ],
+      "port": 4173
+    },
+    {
+      "name": "nexopos",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "cd \"/Users/gulashankumarsony/Desktop/ai codes/NexoPOS/public\" && PHP_CLI_SERVER_WORKERS=4 exec php -S 127.0.0.1:8075 ../vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php"
+      ],
+      "port": 8075,
+      "url": "http://127.0.0.1:8075"
+    },
+    {
+      "name": "nitypos-rehearsal",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "cd \"/private/tmp/claude-501/s/709984636950/scratchpad/rehearsal/nitypos/public\" && PHP_CLI_SERVER_WORKERS=4 exec php -S 127.0.0.1:8090 ../vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php"
+      ],
+      "port": 8090,
+      "url": "http://rehearsal.localhost:8090"
+    },
+    {
+      "name": "pocket-tape",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "/Users/gulashankumarsony/Desktop/ai codes/retro-cassette/serve.py",
+        "8123"
+      ],
+      "port": 8123
+    },
+    {
+      "name": "hemnthapp-offline",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "cd \"/Users/gulashankumarsony/Desktop/ai codes/hemnthapp-offline\" && exec python3 -m http.server 8771 --bind 127.0.0.1"
+      ],
+      "port": 8771,
+      "url": "http://127.0.0.1:8771"
+    },
+    {
+      "name": "free-ai-gateway",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "/Users/gulashankumarsony/Desktop/ai codes/free-ai-gateway/app.py"
+      ],
+      "port": 8790,
+      "url": "http://127.0.0.1:8790"
+    },
+    {
+      "name": "car-game",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "cd \"/Users/gulashankumarsony/Desktop/ai codes/car-game\" && exec python3 -m http.server 8800 --bind 127.0.0.1"
+      ],
+      "port": 8800,
+      "url": "http://127.0.0.1:8800"
+    }
+  ]
+}

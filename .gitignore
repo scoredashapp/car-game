@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Embedded repos (use submodules instead)
+OmniRoute/
+hemnthapp-offline/
+kite-and-pnl-pro/
+
+# Temp files
+tmp/
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
